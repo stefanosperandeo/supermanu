@@ -1,1 +1,49 @@
-test prova
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SuperManu - Retro Platformer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-wrapper">
+    <div id="hud">
+      <div class="hud-item">MANU: <span id="hud-score">000000</span></div>
+      <div class="hud-item">VITE: <span id="hud-lives">❤️❤️❤️</span></div>
+      <div class="hud-item">MONDO: <span id="hud-world">1-1</span></div>
+      <div class="hud-item">TEMPO: <span id="hud-time">300</span></div>
+      <button id="btn-mute" title="Audio On/Off">🔊</button>
+    </div>
+
+    <canvas id="gameCanvas" width="800" height="450"></canvas>
+
+    <!-- Schermata Overlay (Titolo / Intro Livello / Game Over / Vittoria) -->
+    <div id="overlay" class="visible">
+      <h1 id="overlay-title">SUPER MANU</h1>
+      <p id="overlay-subtitle">Salva Stewie dalle grinfie dei nemici attraverso 4 mondi!</p>
+      <div id="overlay-controls-hint">
+        Tastiera: <b>← → / A D</b> Muovi | <b>SPAZIO / W / ↑</b> Salta | <b>X / SHIFT</b> Fuoco
+      </div>
+      <button id="btn-start">INIZIA AVVENTURA</button>
+    </div>
+
+    <!-- Controlli Touch per Smartphone/Tablet -->
+    <div id="touch-controls">
+      <div class="touch-left">
+        <button id="touch-left" class="touch-btn">◀</button>
+        <button id="touch-right" class="touch-btn">▶</button>
+      </div>
+      <div class="touch-right">
+        <button id="touch-fire" class="touch-btn action">🔥 FUOCO</button>
+        <button id="touch-jump" class="touch-btn action">▲ SALTA</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="audio.js"></script>
+  <script src="sprites.js"></script>
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
